@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://l06t7gpjpa7"]
+
+[ext_resource type="PackedScene" uid="uid://dkmq2gia5w06j" path="res://assets/textures/terreno/moist_clayey_soil_full_of_straw.glb" id="1_evga8"]
+
+[node name="Sketchfab_Scene" instance=ExtResource("1_evga8")]
+
+[node name="Object_2" parent="Sketchfab_model/4530deeb0f3e437bb138fc1bfe9a26ab_obj_cleaner_materialmerger_gles" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 77)

@@ -1,0 +1,216 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://ugiie2f16gr1"
+path="res://.godot/imported/psx_tropical_pack_v1.glb-45452db06c68b5d935697002c5757b3b.scn"
+
+[deps]
+
+source_file="res://assets/models/entorno/psx_tropical_pack_v1.glb"
+dest_files=["res://.godot/imported/psx_tropical_pack_v1.glb-45452db06c68b5d935697002c5757b3b.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"meshes": {
+"Sketchfab_Scene_bush_bush_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_bush_bush_0.res",
+"save_to_file/path": "uid://bfev5g5eoomt1"
+},
+"Sketchfab_Scene_coconut_coconut_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_coconut_coconut_0.res",
+"save_to_file/path": "uid://b15v5j3hvapyi"
+},
+"Sketchfab_Scene_grass_grass_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_grass_grass_0.res",
+"save_to_file/path": "uid://i5fufmq2j1po"
+},
+"Sketchfab_Scene_large_stone_large_stone_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_large_stone_large_stone_0.res",
+"save_to_file/path": "uid://dikopvkiivwrp"
+},
+"Sketchfab_Scene_leaves_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_leaves_leaf_0.res",
+"save_to_file/path": "uid://ceg5p1njc2bud"
+},
+"Sketchfab_Scene_palm_tree_001_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_001_bark_0.res",
+"save_to_file/path": "uid://bijwta6c4h1k5"
+},
+"Sketchfab_Scene_palm_tree_001_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_001_leaf_0.res",
+"save_to_file/path": "uid://cg3885uwd44q3"
+},
+"Sketchfab_Scene_palm_tree_002_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_002_bark_0.res",
+"save_to_file/path": "uid://b322alirkfbu6"
+},
+"Sketchfab_Scene_palm_tree_002_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_002_leaf_0.res",
+"save_to_file/path": "uid://clj50tqhibapt"
+},
+"Sketchfab_Scene_palm_tree_003_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_003_bark_0.res",
+"save_to_file/path": "uid://ry556owpfsta"
+},
+"Sketchfab_Scene_palm_tree_003_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_003_leaf_0.res",
+"save_to_file/path": "uid://ceri73u73i56h"
+},
+"Sketchfab_Scene_palm_tree_004_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_004_bark_0.res",
+"save_to_file/path": "uid://b5jubwb5mji1i"
+},
+"Sketchfab_Scene_palm_tree_004_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_004_leaf_0.res",
+"save_to_file/path": "uid://yojbrt7rup28"
+},
+"Sketchfab_Scene_palm_tree_005_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_005_bark_0.res",
+"save_to_file/path": "uid://cu7xd6y4d48ds"
+},
+"Sketchfab_Scene_palm_tree_005_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_005_leaf_0.res",
+"save_to_file/path": "uid://di6huf36mc6h8"
+},
+"Sketchfab_Scene_palm_tree_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_bark_0.res",
+"save_to_file/path": "uid://blvmyokpy8031"
+},
+"Sketchfab_Scene_palm_tree_leaf_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_palm_tree_leaf_0.res",
+"save_to_file/path": "uid://budb6e6suan3i"
+},
+"Sketchfab_Scene_small_stone_small_stone_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_small_stone_small_stone_0.res",
+"save_to_file/path": "uid://vy71q4o3chsj"
+},
+"Sketchfab_Scene_trunk_bark_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/models/entorno/mesh palma/Sketchfab_Scene_trunk_bark_0.res",
+"save_to_file/path": "uid://b1ls4fivda7d2"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

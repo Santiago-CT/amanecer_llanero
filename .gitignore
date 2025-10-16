@@ -1,0 +1,19 @@
+# Godot-specific ignores
+.godot/
+!.godot/exported/
+!.godot/icon.svg.import
+!.godot/project.godot
+*.translation
+*.remap
+
+# Mono-specific ignores
+.mono/
+bin/
+obj/
+
+# Ignorar la carpeta de addons.
+# Es mejor que otros colaboradores los instalen desde la AssetLib.
+/addons/
+
+# Ignorar la carpeta de demo del addon Terrain3D.
+/demo/

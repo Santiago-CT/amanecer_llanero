@@ -1,0 +1,72 @@
+[gd_scene load_steps=10 format=3 uid="uid://bdatn75en1u2k"]
+
+[ext_resource type="Script" uid="uid://b31np6w7umdxh" path="res://scenes/scripts/dron_controller.gd" id="1_ojamv"]
+[ext_resource type="PackedScene" uid="uid://n7mvulhtwcck" path="res://assets/models/animales/cow.glb" id="2_n0wv3"]
+[ext_resource type="PackedScene" uid="uid://bpkjvv5ilg7e4" path="res://scenes/palmera.tscn" id="3_nyvrp"]
+[ext_resource type="PackedScene" uid="uid://l06t7gpjpa7" path="res://scenes/tierra.tscn" id="4_ojamv"]
+[ext_resource type="PackedScene" uid="uid://dlirf0g7qj5lo" path="res://scenes/tierra_modulo.tscn" id="5_r0t06"]
+[ext_resource type="PackedScene" uid="uid://scwymxmknk2s" path="res://assets/textures/terreno/lake_shore_drone_scan.glb" id="6_r0t06"]
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_23w73"]
+
+[sub_resource type="Sky" id="Sky_p2x8x"]
+sky_material = SubResource("PhysicalSkyMaterial_23w73")
+
+[sub_resource type="Environment" id="Environment_sbymh"]
+background_mode = 2
+sky = SubResource("Sky_p2x8x")
+ambient_light_color = Color(0.9103679, 0.7028107, 0.5266502, 1)
+ambient_light_energy = 0.4
+tonemap_mode = 3
+glow_enabled = true
+glow_bloom = 1.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.03
+volumetric_fog_albedo = Color(0.8203544, 0.79230905, 0.96486336, 1)
+
+[node name="Escena1_AmanecerLlanero" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_sbymh")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88, 0, 0)
+light_color = Color(0.91758305, 0.64425683, 0.39503866, 1)
+shadow_enabled = true
+
+[node name="DronCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -2)
+current = true
+script = ExtResource("1_ojamv")
+
+[node name="Sketchfab_Scene4" parent="." instance=ExtResource("2_n0wv3")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 28, 0, -9.188)
+
+[node name="Palmeras" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -2, -10)
+
+[node name="Sketchfab_Scene" parent="Palmeras" instance=ExtResource("3_nyvrp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -30)
+
+[node name="Sketchfab_Scene2" parent="Palmeras" instance=ExtResource("3_nyvrp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, -2, 30)
+
+[node name="Pasto" type="Node3D" parent="."]
+
+[node name="Sketchfab_Scene2" parent="Pasto" instance=ExtResource("5_r0t06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -5.662)
+
+[node name="Sketchfab_Scene4" parent="Pasto" instance=ExtResource("5_r0t06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -5.662)
+
+[node name="Sketchfab_Scene" parent="Pasto" instance=ExtResource("5_r0t06")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 30, -2.5, -19.641)
+
+[node name="Sketchfab_Scene5" parent="Pasto" instance=ExtResource("5_r0t06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -19.641)
+
+[node name="Sketchfab_Scene3" parent="Pasto" instance=ExtResource("4_ojamv")]
+visible = false
+
+[node name="Sketchfab_Scene6" parent="Pasto" instance=ExtResource("6_r0t06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.232, 8, -4.465)
