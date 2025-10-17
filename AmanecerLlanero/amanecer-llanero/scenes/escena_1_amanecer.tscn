@@ -1,0 +1,115 @@
+[gd_scene load_steps=19 format=3 uid="uid://bdatn75en1u2k"]
+
+[ext_resource type="Script" uid="uid://b31np6w7umdxh" path="res://scenes/scripts/dron_controller.gd" id="1_ojamv"]
+[ext_resource type="PackedScene" uid="uid://n7mvulhtwcck" path="res://assets/models/animales/cow.glb" id="2_n0wv3"]
+[ext_resource type="Script" uid="uid://cnw1x1ufvjuc2" path="res://scenes/scripts/vaca_interactiva.gd" id="2_x6ym6"]
+[ext_resource type="PackedScene" uid="uid://bpkjvv5ilg7e4" path="res://scenes/palmera.tscn" id="3_nyvrp"]
+[ext_resource type="PackedScene" uid="uid://dlirf0g7qj5lo" path="res://scenes/tierra_modulo.tscn" id="5_r0t06"]
+[ext_resource type="PackedScene" uid="uid://cie3wo7sg0hn5" path="res://assets/models/animales/capybara_low_poly.glb" id="6_2c1jd"]
+[ext_resource type="PackedScene" uid="uid://scwymxmknk2s" path="res://assets/textures/terreno/lake_shore_drone_scan.glb" id="6_r0t06"]
+[ext_resource type="PackedScene" uid="uid://bhip0rjxx56ko" path="res://assets/models/animales/anaconda.glb" id="7_qblq8"]
+[ext_resource type="PackedScene" uid="uid://bwluyi2n5ftdk" path="res://assets/models/animales/cuban_macaw_nhmw-zoo-vs-50.796.glb" id="8_x6ym6"]
+[ext_resource type="PackedScene" uid="uid://bdrh47wlgks65" path="res://assets/models/animales/giant_anteater.glb" id="9_i0fvj"]
+[ext_resource type="PackedScene" uid="uid://dwuwabxkpru70" path="res://assets/models/animales/jaguar.glb" id="10_x6ym6"]
+[ext_resource type="PackedScene" uid="uid://db47k3nb4a4ug" path="res://assets/models/animales/nile_crocodile_swimming.glb" id="12_p470m"]
+[ext_resource type="PackedScene" uid="uid://dxmafeqg6jfpa" path="res://assets/models/animales/bubulcus_ibis.glb" id="13_llub6"]
+[ext_resource type="PackedScene" uid="uid://bcgbxl6odbcr7" path="res://assets/models/animales/armadillonon-commercial.glb" id="14_45at8"]
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_23w73"]
+
+[sub_resource type="Sky" id="Sky_p2x8x"]
+sky_material = SubResource("PhysicalSkyMaterial_23w73")
+
+[sub_resource type="Environment" id="Environment_sbymh"]
+background_mode = 2
+sky = SubResource("Sky_p2x8x")
+ambient_light_color = Color(0.9103679, 0.7028107, 0.5266502, 1)
+ambient_light_energy = 0.4
+tonemap_mode = 3
+glow_enabled = true
+glow_bloom = 1.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.03
+volumetric_fog_albedo = Color(0.8203544, 0.79230905, 0.96486336, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_i0fvj"]
+
+[node name="Escena1_AmanecerLlanero" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_sbymh")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88, 0, 0)
+light_color = Color(0.91758305, 0.64425683, 0.39503866, 1)
+shadow_enabled = true
+
+[node name="Vaca" parent="." instance=ExtResource("2_n0wv3")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 28, 0, -9.188)
+script = ExtResource("2_x6ym6")
+
+[node name="Vaca1" parent="." instance=ExtResource("2_n0wv3")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 32, 0, -9.188)
+
+[node name="Palmeras" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -2, -10)
+
+[node name="Sketchfab_Scene" parent="Palmeras" instance=ExtResource("3_nyvrp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.96939, 0.19439507, -30.077705)
+
+[node name="Sketchfab_Scene2" parent="Palmeras" instance=ExtResource("3_nyvrp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, -2, 30)
+
+[node name="Pasto" type="Node3D" parent="."]
+
+[node name="Sketchfab_Scene" parent="Pasto" instance=ExtResource("5_r0t06")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 29.969389, -2.305605, -19.718708)
+
+[node name="Sketchfab_Scene2" parent="Pasto" instance=ExtResource("5_r0t06")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 29.969389, -2.305605, -80.077705)
+
+[node name="Sketchfab_Scene6" parent="Pasto" instance=ExtResource("6_r0t06")]
+transform = Transform3D(-1.5, 0, 0, 0, -1.5, 0, 0, 0, -1.5, -1.4019508, -15.028477, 38.684635)
+
+[node name="Sketchfab_Scene3" parent="Pasto" instance=ExtResource("6_2c1jd")]
+
+[node name="Anaconda" parent="." instance=ExtResource("7_qblq8")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 53.58424, 0, 30.579893)
+
+[node name="Guacamayo" parent="." instance=ExtResource("8_x6ym6")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 114.39051, 12.170058, -131.452)
+
+[node name="OsoHormiguero" parent="." instance=ExtResource("9_i0fvj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.34915, 0, -9.797764)
+
+[node name="jaguar" parent="." instance=ExtResource("10_x6ym6")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 29.969, 1.8, -60)
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+script = ExtResource("1_ojamv")
+
+[node name="DronCamera" type="Camera3D" parent="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -2)
+current = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D"]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+shape = SubResource("SphereShape3D_i0fvj")
+
+[node name="Chiguiro" parent="." instance=ExtResource("6_2c1jd")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 8.396, 4.2, 48.654)
+
+[node name="Chiguiro2" parent="." instance=ExtResource("6_2c1jd")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9.839, 4.2, 49.502)
+
+[node name="Chiguiro3" parent="." instance=ExtResource("6_2c1jd")]
+transform = Transform3D(2.4634476, 0, 1.7121408, 0, 3, 0, -1.7121408, 0, 2.4634476, -10.799, 5.35, 42)
+
+[node name="cocodrilo" parent="." instance=ExtResource("12_p470m")]
+transform = Transform3D(0.12408647, 0, -0.9922714, 0, 1, 0, 0.9922714, 0, 0.12408647, -6.0327654, 5.9840617, 45.35737)
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("13_llub6")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 40, 8.5, 50.5)
+
+[node name="armadillo" parent="." instance=ExtResource("14_45at8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, 52)

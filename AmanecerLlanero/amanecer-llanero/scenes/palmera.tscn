@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpkjvv5ilg7e4"]
+
+[ext_resource type="PackedScene" uid="uid://ugiie2f16gr1" path="res://assets/models/entorno/psx_tropical_pack_v1.glb" id="1_e5mh2"]
+
+[node name="Sketchfab_Scene" instance=ExtResource("1_e5mh2")]
